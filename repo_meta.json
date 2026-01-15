@@ -1,0 +1,7 @@
+{
+  "name": "read-aloud-button-chatgpt",
+  "description": "Chrome extension adding persistent Read Aloud button to ChatGPT toolbar",
+  "topics": ["chrome-extension", "chatgpt", "audio", "javascript", "browser-extension"],
+  "private": false,
+  "homepage": "https://ckrest.dev/projects/read-aloud-button-chatgpt/"
+}
